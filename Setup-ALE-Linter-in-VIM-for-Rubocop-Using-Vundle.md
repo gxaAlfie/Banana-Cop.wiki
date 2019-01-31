@@ -51,4 +51,5 @@ let g:ale_lint_on_text_changed = 'never'
 let g:ale_lint_on_enter = 0
 ```
 
-After adding these configurations, you should be able to start linter ruby code with Rubocop using ALE.
+------
+After adding these configurations, you should be able to start linting ruby code with Rubocop using ALE.
