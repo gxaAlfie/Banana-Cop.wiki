@@ -1,0 +1,1 @@
+Further information on: http://spacemacs.org/layers/+checkers/syntax-checking/README.html
