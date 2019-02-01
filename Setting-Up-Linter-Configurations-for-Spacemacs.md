@@ -18,4 +18,9 @@ ruby-rubocop
 then your linter configuration is now all set and ready to be used.
 
 # Notes:
-1. Emacs postips(inline error messages) seems to be broken on MacOS Mojave and has no workaround as of the moment of writing. The above configuration accounts for this thus writing the additional option `syntax-checking-enable-tootltips nil`. The error messages can be found on your powerline bar when you position your cursor to the offending code.
+- Emacs postips(inline error messages) seems to be broken on MacOS Mojave and has no workaround as of the moment of writing. The above configuration accounts for this thus writing the additional option `syntax-checking-enable-tootltips nil`. The error messages can be found on your powerline bar when you position your cursor to the offending code.
+
+***
+
+References:
+1. Documentation for Syntax Checking Layer on: http://spacemacs.org/layers/+checkers/syntax-checking/README.html
