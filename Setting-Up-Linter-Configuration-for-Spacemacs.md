@@ -8,4 +8,10 @@
                      syntax-checking-enable-tooltips nil)))
 ```
 4. type in `SPC f e R` in normal mode to apply the changes and then reload your spacemacs with `SPC q r`
-5. type in `SPC e v` to verify your linter setup.
+5. type in `SPC e v` to verify your linter setup. You might see something like this:
+```emacs
+ruby-rubocop
+  - may enable: yes
+  - executable: Found at /home/user/.rvm/gems/ruby-2.6.0/bin/rubocop
+  - configuration file: Not found
+```
