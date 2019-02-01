@@ -1,1 +1,1 @@
-Welcome to the Rubocop-Settings wiki!
+Welcome to the Banana-Cop wiki!
