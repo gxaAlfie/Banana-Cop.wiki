@@ -1,0 +1,11 @@
+# Installation
+1. Make sure you already have `rubocop` gem installed in your current project
+2. In your spacemacs editor type `SPC f e d` in normal mode to open your .spacemacs configuration
+3. Uncomment `syntax-checking` under the `dotspacemacs-configuration-layers`
+```emacs
+(setq-default dotspacemacs-configuration-layers
+  '((syntax-checking :variables
+                     syntax-checking-enable-tooltips nil)))
+```
+4. type in `SPC f e R` in normal mode to apply the changes and then reload your spacemacs with `SPC q r`
+5. type in `SPC e v` to verify your linter setup.
