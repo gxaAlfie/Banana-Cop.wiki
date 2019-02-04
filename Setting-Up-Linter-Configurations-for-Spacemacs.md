@@ -1,5 +1,5 @@
 # Installation
-1. Make sure you already have `rubocop` gem installed in your current project
+1. Make sure you already have installed `rubocop` gem according to the README instructions found on [this project's front page](https://github.com/gxaAlfie/Banana-Cop)
 2. In your spacemacs editor type `SPC f e d` in normal mode to open your .spacemacs configuration
 3. Uncomment `syntax-checking` under the `dotspacemacs-configuration-layers`
 ```emacs
@@ -13,7 +13,7 @@
 ruby-rubocop
   - may enable: yes
   - executable: Found at /home/user/.rvm/gems/ruby-2.6.0/bin/rubocop
-  - configuration file: Not found
+  - configuration file: Found at "<your-project-root/.rubocop.yml>"
 ```
 then your linter configuration is now all set and ready to be used.
 
